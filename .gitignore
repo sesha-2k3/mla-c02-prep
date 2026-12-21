@@ -1,0 +1,81 @@
+# Secrets and credentials (never commit)
+.env
+.env.*
+*.pem
+*.key
+.aws/
+credentials
+config.json
+secrets*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter / SageMaker Studio
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+.sagemaker/
+.virtual_documents/
+
+# Data and model artifacts (keep these in S3, not git)
+data/
+datasets/
+*.parquet
+*.orc
+*.avro
+*.jsonl
+*.tar.gz
+*.zip
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.h5
+model.tar.gz
+# CSVs are ignored except the tracker files
+*.csv
+!hours.csv
+!practice-exams/*.csv
+
+# Terraform 
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!example.tfvars
+crash.log
+.terraform.lock.hcl
+
+# AWS CDK / CloudFormation / SAM 
+cdk.out/
+cdk.context.json
+.aws-sam/
+packaged*.yaml
+
+# Node (CDK in TypeScript, MedCite frontend)
+node_modules/
+dist/
+build/
+.next/
+
+# Logs
+*.log
+logs/
+mlruns/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
